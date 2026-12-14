@@ -1,6 +1,6 @@
 module github.com/zeiss/natz-operator
 
-go 1.26.5
+go 1.27.0
 
 tool (
 	github.com/golang/mock/mockgen/model
@@ -18,9 +18,9 @@ tool (
 )
 
 require (
-	github.com/nats-io/jwt/v2 v2.8.3
+	github.com/nats-io/jwt/v2 v2.9.1
 	github.com/nats-io/nats.go v1.56.0
-	github.com/nats-io/nkeys v0.4.18
+	github.com/nats-io/nkeys v0.5.1
 	github.com/pkg/errors v0.9.1
 	github.com/samber/lo v1.53.0
 	github.com/spf13/cobra v1.10.2
